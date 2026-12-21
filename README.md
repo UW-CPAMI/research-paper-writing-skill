@@ -11,19 +11,18 @@ or review articles.
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE-CODE)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 
-> **Md Rezwanul Haque**<br>
-> PhD student, Electrical and Computer Engineering, University of Waterloo<br>
-> Graduate researcher, CPAMI Lab (Centre for Pattern Analysis and Machine Intelligence)<br>
-> [rezwan.xyz](https://rezwan.xyz) · [GitHub @rezwanh001](https://github.com/rezwanh001)
->
-> **In collaboration with Md. Milon Islam**, Assistant Professor, Khulna
-> University of Engineering & Technology (KUET), Bangladesh
-> ([Google Scholar](https://scholar.google.com/citations?user=ABC_LOAAAAAJ&hl=en)),
-> author of the paper-type guidelines this project adapts.
+## People
 
-A resource of the [CPAMI Lab](https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/).
-It is not an official publication of, or endorsed by, the University of
-Waterloo.
+| Person | Role in this project |
+|---|---|
+| **Md. Milon Islam, Ph.D.**<br>Assistant Professor, Department of Computer Science and Engineering<br>Khulna University of Engineering & Technology (KUET), Khulna 9203, Bangladesh<br>Email: milonislam@cse.kuet.ac.bd · [Google Scholar](https://scholar.google.com/citations?user=ABC_LOAAAAAJ&hl=en) | Main planner of the project and author of the conference, journal, dataset, and survey paper guidelines that it adapts |
+| **Md Rezwanul Haque**<br>PhD student, Electrical and Computer Engineering, University of Waterloo<br>Graduate researcher, CPAMI Lab<br>[rezwan.xyz](https://rezwan.xyz) · [GitHub @rezwanh001](https://github.com/rezwanh001) | Developer and maintainer: skill, rules, linter, prompts, and platform guides |
+| **Prof. Zhou Wang**<br>Professor and Tier 1 Canada Research Chair, Electrical and Computer Engineering, University of Waterloo<br>[University profile](https://uwaterloo.ca/electrical-computer-engineering/profile/z70wang) · [Homepage](https://ece.uwaterloo.ca/~z70wang/) | PhD supervisor |
+| **Prof. Fakhri Karray**<br>Professor Emeritus, Electrical and Computer Engineering, University of Waterloo<br>[University profile](https://uwaterloo.ca/electrical-computer-engineering/profile/karray) | PhD supervisor |
+
+Developed at the [CPAMI Lab](https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/)
+(Centre for Pattern Analysis and Machine Intelligence), University of
+Waterloo, as a lab resource for students and researchers writing papers.
 
 ---
 
@@ -177,6 +176,13 @@ The guidance draws on these published articles, cited in the rules where used
 
 ## Acknowledgments
 
+- **Md. Milon Islam** planned this project and wrote the conference,
+  journal, dataset, and survey paper writing guidelines and the AI prompt
+  sheets that the paper-type structures and the drafting workflow adapt,
+  used with his permission.
+- **Prof. Zhou Wang and Prof. Fakhri Karray** (University of Waterloo)
+  supervise the doctoral research of Md Rezwanul Haque at the CPAMI Lab,
+  where this resource was developed.
 - **Zhuang Liu Lab, Princeton University.** Much of the core guidance adapts
   Zhuang Liu's [*Writing Guide*](https://github.com/zlab-princeton-internal/writing-guide)
   and [*Figure & Table Guide*](https://github.com/zlab-princeton-internal/figure-guide),
@@ -185,9 +191,6 @@ The guidance draws on these published articles, cited in the rules where used
   renumbers them, and tags each with its original ID; two example tables are
   copied unchanged. The rules originated with those guides, not with this
   project. Details: [NOTICE.md](NOTICE.md).
-- **Md. Milon Islam** wrote the conference, journal, dataset, and survey
-  paper writing guidelines and the AI prompt sheets that the paper-type
-  structures and the drafting workflow adapt, used with his permission.
 - The authors of the articles listed under [References](#references).
 
 ## How to cite
@@ -196,8 +199,8 @@ If this project helps your work, please cite it (see
 [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
-@software{haque2026researchpaperwriting,
-  author  = {Haque, Md Rezwanul},
+@software{islam2026researchpaperwriting,
+  author  = {Islam, Md. Milon and Haque, Md Rezwanul and Wang, Zhou and Karray, Fakhri},
   title   = {research-paper-writing-skill: An Agent Skill, Prompts, and Linter for Writing Research Papers},
   year    = {2026},
   version = {1.0.0},

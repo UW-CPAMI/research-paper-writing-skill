@@ -4,10 +4,22 @@ type: software
 title: "research-paper-writing-skill: An Agent Skill, Prompts, and Linter for Writing Research Papers"
 version: 1.0.0
 authors:
+  - family-names: Islam
+    given-names: Md. Milon
+    affiliation: "Department of Computer Science and Engineering, Khulna University of Engineering & Technology"
+    email: milonislam@cse.kuet.ac.bd
   - family-names: Haque
     given-names: Md Rezwanul
     affiliation: "CPAMI Lab, University of Waterloo"
     website: "https://rezwan.xyz"
+  - family-names: Wang
+    given-names: Zhou
+    affiliation: "Department of Electrical and Computer Engineering, University of Waterloo"
+    website: "https://ece.uwaterloo.ca/~z70wang/"
+  - family-names: Karray
+    given-names: Fakhri
+    affiliation: "Department of Electrical and Computer Engineering, University of Waterloo"
+    website: "https://uwaterloo.ca/electrical-computer-engineering/profile/karray"
 repository-code: "https://github.com/UW-CPAMI/research-paper-writing-skill"
 url: "https://github.com/UW-CPAMI/research-paper-writing-skill"
 abstract: >-

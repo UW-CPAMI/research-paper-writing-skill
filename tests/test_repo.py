@@ -93,8 +93,9 @@ def text_files():
 
 
 def test_no_email_addresses_in_repository_text():
-    email = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}")
-    allowed = {"noreply@anthropic.com"}
+    email = re.compile(r"[A-Za-z0-9._%+-]+@(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}")
+    allowed = {"noreply@anthropic.com",
+               "milonislam@cse.kuet.ac.bd"}  # public work address, listed at the owner's request
     found = []
     for path in text_files():
         for m in email.finditer(open(path, encoding="utf-8", errors="replace").read()):
