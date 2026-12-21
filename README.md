@@ -46,32 +46,109 @@ Waterloo, as a lab resource for students and researchers writing papers.
 The skill never invents data, results, or citations. Where information is
 missing, it inserts `[TODO]`, `[CITATION NEEDED]`, or `[CHECK]` and lists them.
 
-## Quick start
+## Install it
 
-| Platform | How | Guide |
+Pick your tool. Each guide below takes about two minutes, and every platform
+has a fuller page under [`platforms/`](platforms/) with the date it was
+checked and links to the official documentation.
+
+| You use | What you do | Full guide |
 |---|---|---|
-| Claude (claude.ai, apps) | Upload `research-paper-writing.zip` from the [latest release](https://github.com/UW-CPAMI/research-paper-writing-skill/releases/latest) under **Customize > Skills** | [platforms/claude.md](platforms/claude.md) |
-| Claude Code | Copy `skill/research-paper-writing/` to `~/.claude/skills/` | [platforms/claude.md](platforms/claude.md#claude-code) |
-| ChatGPT | A Project with the full prompt and reference files; or upload the skill (Business, Enterprise, Edu) | [platforms/chatgpt.md](platforms/chatgpt.md) |
-| Gemini | Upload the ZIP under **Customize > Skills > Create > Upload**; Antigravity reads skill folders | [platforms/gemini.md](platforms/gemini.md) |
-| Perplexity | Upload the skill, or a Project with the compact prompt | [platforms/perplexity.md](platforms/perplexity.md) |
-| DeepSeek | The full prompt as the `system` message (API), or paste it in a chat | [platforms/deepseek.md](platforms/deepseek.md) |
-| Groq | The full prompt in the Playground's System field or the API | [platforms/groq.md](platforms/groq.md) |
-| Copilot, Codex, other agents | Copy the skill folder to `.github/skills/`, `.agents/skills/`, or point `AGENTS.md` at it | [platforms/other-agents.md](platforms/other-agents.md) |
-| No AI tool | The linter and the audit checklist | [platforms/manual.md](platforms/manual.md) |
+| 💬 **Claude** (claude.ai, desktop, mobile) | Upload the ZIP under **Customize > Skills** | [Step by step](#-claude-on-the-web) · [claude.md](platforms/claude.md) |
+| 💻 **Claude Code** (VS Code, terminal) | Link or copy the skill folder into `~/.claude/skills/` | [Step by step](#-claude-code-in-vs-code) · [claude.md](platforms/claude.md#claude-code) |
+| ✨ **Gemini** | Upload the ZIP under **Customize > Skills > Create > Upload** | [Step by step](#-gemini-on-the-web) · [gemini.md](platforms/gemini.md) |
+| 🤖 **ChatGPT** | A Project with the full prompt and reference files; or upload the skill (Business, Enterprise, Edu) | [chatgpt.md](platforms/chatgpt.md) |
+| 🔎 **Perplexity** | Upload the skill, or a Project with the compact prompt | [perplexity.md](platforms/perplexity.md) |
+| 🐋 **DeepSeek** | The full prompt as the `system` message (API), or paste it in a chat | [deepseek.md](platforms/deepseek.md) |
+| ⚡ **Groq** | The full prompt in the Playground's System field or the API | [groq.md](platforms/groq.md) |
+| 🧩 **Copilot, Codex, other agents** | Copy the skill folder to `.github/skills/` or `.agents/skills/`, or point `AGENTS.md` at it | [other-agents.md](platforms/other-agents.md) |
+| 📝 **No AI tool** | The linter and the audit checklist | [manual.md](platforms/manual.md) |
 
-Claude Code in one step:
+### 💬 Claude on the web
 
-```bash
-git clone https://github.com/UW-CPAMI/research-paper-writing-skill.git
-cp -r research-paper-writing-skill/skill/research-paper-writing ~/.claude/skills/
-```
+You need a Claude account on any plan, with code execution turned on.
 
-Then ask, for example: "Review main.tex for a double-blind conference
-submission."
+1. **Download the skill.** Get `research-paper-writing.zip` from the
+   [latest release](https://github.com/UW-CPAMI/research-paper-writing-skill/releases/latest).
+   Keep it zipped.
+2. **Turn on code execution.** Open **Settings > Capabilities** and switch on
+   **Code execution and file creation**. On a Team or Enterprise plan, an
+   owner turns on skills for the organization.
+3. **Open the skills page.** In the sidebar, go to **Customize > Skills**.
+4. **Remove an older version, if you have one.** If you uploaded an earlier
+   paper-writing skill, open its **⋯** menu and delete it, so that Claude does
+   not have two skills competing for the same requests.
+5. **Upload.** Click **+**, choose **Upload a skill**, and select the ZIP.
+6. **Check that it is on.** `research-paper-writing` now appears in the list
+   with its switch on.
+7. **Try it.** Start a new chat, attach your `main.tex` (or a PDF), and ask:
 
-Platform menus and plans change. Each guide states the date it was checked
-and links the official documentation.
+   > Review this paper for a double-blind conference submission.
+
+### 💻 Claude Code in VS Code
+
+Claude Code reads skills from a folder, so there is no ZIP to upload. These
+are the exact steps used to install the skill in the Claude Code extension
+for VS Code; they work the same in the terminal.
+
+1. **Get the repository** (any folder you like):
+
+   ```bash
+   git clone https://github.com/UW-CPAMI/research-paper-writing-skill.git
+   cd research-paper-writing-skill
+   ```
+
+2. **Install the skill for all your projects.** A symbolic link keeps it up to
+   date: a later `git pull` updates the skill too.
+
+   ```bash
+   mkdir -p ~/.claude/skills
+   ln -s "$PWD/skill/research-paper-writing" ~/.claude/skills/research-paper-writing
+   ```
+
+   Prefer a plain copy? Use
+   `cp -r skill/research-paper-writing ~/.claude/skills/` instead. To share
+   the skill with co-authors of one paper, copy it into that project's
+   `.claude/skills/` folder and commit it.
+3. **Open Claude Code.** In VS Code, click the Claude icon in the sidebar (or
+   run `claude` in a terminal).
+4. **Check the list.** Type `/skills`. You should see
+   `✔ research-paper-writing`. If it is missing, type `/reload-skills`.
+5. **Use it.** Type `/research-paper-writing`, or just ask in plain words:
+
+   > Audit main.tex for a journal submission and run the linter.
+
+   Claude Code can read your whole LaTeX project, run the linter, and compile
+   the PDF, so this is the most complete way to use the skill.
+
+**Replacing an older skill.** Skills you uploaded to claude.ai also appear in
+Claude Code, marked "claude.ai sync". To retire an old one (for example, an
+earlier `paper-writing-guide`), delete it on claude.ai under
+**Customize > Skills**. Deleting its local copy is not enough, because the
+next sync brings it back. If you install this skill both on claude.ai and as
+a local folder, it is listed twice; keep one of them.
+
+### ✨ Gemini on the web
+
+You need a personal Google account (18 or over). Work and school accounts may
+not have skills yet.
+
+1. **Download the skill.** Get `research-paper-writing.zip` from the
+   [latest release](https://github.com/UW-CPAMI/research-paper-writing-skill/releases/latest).
+2. **Open the skills page.** At gemini.google.com, go to
+   **Customize > Skills**.
+3. **Upload.** Click **Create**, then **Upload**, and select the ZIP.
+4. **Check that it is active,** then start a chat, attach your paper, and
+   ask for a review.
+
+Using ChatGPT, Perplexity, or another tool? Follow its guide in the table
+above.
+
+### 📸 Screenshots
+
+Screenshots for each of these steps are on the way. The list of planned
+images is in [`docs/screenshots/`](docs/screenshots/README.md), and
+contributions are welcome.
 
 ## The linter
 
