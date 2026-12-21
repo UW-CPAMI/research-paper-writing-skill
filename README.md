@@ -10,6 +10,8 @@ or review articles.
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE-CODE)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
+[![Downloads](https://img.shields.io/github/downloads/UW-CPAMI/research-paper-writing-skill/total?label=downloads)](https://github.com/UW-CPAMI/research-paper-writing-skill/releases)
+[![GitHub stars](https://img.shields.io/github/stars/UW-CPAMI/research-paper-writing-skill?style=flat)](https://github.com/UW-CPAMI/research-paper-writing-skill/stargazers)
 
 ## People
 
@@ -269,6 +271,20 @@ The guidance draws on these published articles, cited in the rules where used
   copied unchanged. The rules originated with those guides, not with this
   project. Details: [NOTICE.md](NOTICE.md).
 - The authors of the articles listed under [References](#references).
+
+## Usage
+
+<a href="https://github.com/UW-CPAMI/research-paper-writing-skill/blob/metrics/usage.svg">
+  <img src="https://raw.githubusercontent.com/UW-CPAMI/research-paper-writing-skill/metrics/usage.svg" alt="Usage chart: release downloads, GitHub stars, unique visitors per day, and unique cloners per day, updated daily" width="880">
+</a>
+
+The chart is redrawn every day by the
+[Usage metrics workflow](.github/workflows/metrics.yml) from GitHub's own
+counts: release downloads, stars, and the repository's traffic. The skill and
+the linter collect nothing from the people who use them. The daily figures
+are kept on the [`metrics` branch](https://github.com/UW-CPAMI/research-paper-writing-skill/tree/metrics).
+
+If the skill helped your paper, a star helps others find it.
 
 ## How to cite
 

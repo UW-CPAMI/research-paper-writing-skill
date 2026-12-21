@@ -1,0 +1,84 @@
+name: Usage metrics
+
+# Once a day: read the repository's public counts (downloads, stars, forks,
+# watchers) and, with the TRAFFIC_TOKEN secret, its traffic (views, visitors,
+# clones), store them on the `metrics` branch, and redraw usage.svg there.
+# On Mondays, also post a summary as a comment on the "Usage reports" issue,
+# which GitHub emails to the person mentioned in REPORT_MENTION.
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      report:
+        description: "Also post the weekly report now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: usage-metrics
+  cancel-in-progress: false
+
+env:
+  REPORT_MENTION: rezwanh001
+
+jobs:
+  metrics:
+    if: github.repository == 'UW-CPAMI/research-paper-writing-skill'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: metrics
+          path: metrics-data
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Collect today's counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+        run: python tools/metrics.py collect --repo "$GITHUB_REPOSITORY" --data metrics-data
+
+      - name: Draw the chart
+        run: python tools/metrics.py render --data metrics-data
+
+      - name: Save to the metrics branch
+        working-directory: metrics-data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -q -m "Usage metrics for $(date -u +%F)"
+            git push -q origin HEAD:metrics
+          fi
+
+      - name: Post the weekly report (Mondays, or when asked)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASKED: ${{ github.event_name == 'workflow_dispatch' && inputs.report }}
+        run: |
+          if [ "$ASKED" != "true" ] && [ "$(date -u +%u)" != "1" ]; then
+            echo "Not Monday; no report."
+            exit 0
+          fi
+          gh label create usage-report --color 1f6feb \
+            --description "Automated weekly usage report" --force
+          issue=$(gh issue list --label usage-report --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -z "$issue" ]; then
+            issue=$(gh issue create --title "Usage reports" --label usage-report \
+              --body "A weekly usage summary is posted here as a comment every Monday by the Usage metrics workflow. The chart is on the [metrics branch](https://github.com/$GITHUB_REPOSITORY/blob/metrics/usage.svg). Subscribe to this issue to get each report by email." \
+              | sed 's#.*/##')
+          fi
+          python tools/metrics.py report --data metrics-data --mention "$REPORT_MENTION" > report.md
+          gh issue comment "$issue" --body-file report.md
