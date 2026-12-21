@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    # Official Python images keep older versions (such as 3.8) available.
+    container: python:${{ matrix.python }}-slim
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pytest
+        run: python -m pip install --quiet pytest
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Lint the example papers
+        run: |
+          python skill/research-paper-writing/scripts/lint_paper.py examples/good-paper/main.tex --fail-on warn
+          python skill/research-paper-writing/scripts/lint_paper.py examples/bad-paper/main.tex --anon > /dev/null \
+            && { echo "the flawed example should fail"; exit 1; } || test $? -eq 1
+
+  checks:
+    name: Links, README, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check relative links
+        run: python tools/check_links.py
+      - name: Word checks on the README
+        run: python skill/research-paper-writing/scripts/lint_paper.py README.md --plain --fail-on warn
+      - name: Build the skill package
+        run: python tools/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-paper-writing-skill
+          path: dist/

@@ -1,0 +1,57 @@
+% Preamble additions collected from the Princeton Zhuang Liu Lab writing and
+% figure guides (CC BY 4.0). Check each against the venue's style file before
+% use; some templates already load hyperref, xcolor, or caption.
+
+% Finer spacing, which can remove some widow lines (LA.1)
+\usepackage{microtype}
+
+% Method name; \xspace adds the following space automatically (P.3)
+\usepackage{xspace}
+\newcommand{\method}{MethodName\xspace}
+
+% Citation and link colors (C.10)
+\usepackage{xcolor}
+\usepackage[pagebackref=false, breaklinks=true, colorlinks,
+            citecolor=citecolor, linkcolor=linkcolor, bookmarks=false]{hyperref}
+\definecolor{citecolor}{HTML}{0071BC} % citation links
+\definecolor{linkcolor}{HTML}{ED1C24} % internal links (refs, TOC, etc.)
+
+% URL line breaks
+\usepackage{url}
+\def\UrlBreaks{\do\/\do-}
+
+% Paragraph titles: bold, inline, with a small space before (F.5)
+\renewcommand{\paragraph}[1]{\vspace{1.25mm}\noindent\textbf{#1}}
+
+% Author comments; change \commentstrue to \commentsfalse to hide all (SUB.3)
+\newif\ifcomments \commentstrue
+\newcommand{\ab}[1]{\ifcomments{\color{orange}[AB: #1]}\fi}
+
+% Captions smaller than body text (figure guide, Captions), if the venue allows
+\usepackage{caption}
+\captionsetup{font=footnotesize}
+
+% Tables (figure guide, Tables), from MAE
+% Fixed-width centered column, e.g., x{40}
+\usepackage{array}
+\newcolumntype{x}[1]{>{\centering\arraybackslash}p{#1pt}}
+% Thicker horizontal line, e.g., under the header
+\newlength\savewidth
+\newcommand\shline{\noalign{\global\savewidth\arrayrulewidth
+  \global\arrayrulewidth 1pt}\hline\noalign{\global\arrayrulewidth\savewidth}}
+% Column padding and row spacing, e.g., \tablestyle{4pt}{1.05}
+\newcommand{\tablestyle}[2]{\setlength{\tabcolsep}{#1}%
+  \renewcommand{\arraystretch}{#2}\centering\footnotesize}
+
+% Example table:
+% \begin{table}[t]
+% {\tablestyle{4pt}{1.1}
+% \begin{tabular}{lx{54}x{54}x{54}}
+% method & top-1 acc. (\%) & params (M) & FLOPs (G) \\
+% \shline
+% ResNet-50 & 76.1 & 25.6 & 4.1 \\
+% ours & \textbf{83.1} & 28.4 & 4.5 \\
+% \shline
+% \end{tabular}}
+% \caption{Comparison with previous methods on ImageNet.}
+% \end{table}

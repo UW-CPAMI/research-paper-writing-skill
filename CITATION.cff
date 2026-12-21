@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "research-paper-writing-skill: An Agent Skill, Prompts, and Linter for Writing Research Papers"
+version: 1.0.0
+authors:
+  - family-names: Haque
+    given-names: Md Rezwanul
+    affiliation: "CPAMI Lab, University of Waterloo"
+    website: "https://rezwan.xyz"
+repository-code: "https://github.com/UW-CPAMI/research-paper-writing-skill"
+url: "https://github.com/UW-CPAMI/research-paper-writing-skill"
+abstract: >-
+  An Agent Skill, portable system prompts, and a dependency-free LaTeX linter
+  for writing, reviewing, and polishing computer science, AI, and electrical
+  engineering research papers (conference, journal, dataset, and survey
+  papers). Rules carry source tags and adapt the Zhuang Liu Lab writing and
+  figure guides (CC BY 4.0) and paper writing guidelines by Md. Milon Islam.
+keywords:
+  - academic writing
+  - research papers
+  - LaTeX
+  - agent skills
+  - peer review
+license:
+  - CC-BY-4.0
+  - MIT
+references:
+  - type: generic
+    title: "Writing Guide"
+    authors:
+      - family-names: Liu
+        given-names: Zhuang
+    url: "https://github.com/zlab-princeton-internal/writing-guide"
+    license: CC-BY-4.0
+  - type: generic
+    title: "Figure & Table Guide"
+    authors:
+      - family-names: Liu
+        given-names: Zhuang
+    url: "https://github.com/zlab-princeton-internal/figure-guide"
+    license: CC-BY-4.0
+  - type: unpublished
+    title: "Conference, Journal, Dataset, and Survey Paper Writing Guidelines and AI Prompt Sheets, version 1.0"
+    authors:
+      - family-names: Islam
+        given-names: Md. Milon
+    year: 2026
