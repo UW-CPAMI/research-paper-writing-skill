@@ -17,8 +17,8 @@ or review articles.
 |---|---|
 | **Md. Milon Islam, Ph.D.**<br>Assistant Professor, Department of Computer Science and Engineering<br>Khulna University of Engineering & Technology (KUET), Khulna 9203, Bangladesh<br>Email: milonislam@cse.kuet.ac.bd · [Google Scholar](https://scholar.google.com/citations?user=ABC_LOAAAAAJ&hl=en) | Main planner of the project and author of the conference, journal, dataset, and survey paper guidelines that it adapts |
 | **Md Rezwanul Haque**<br>PhD student, Electrical and Computer Engineering, University of Waterloo<br>Graduate researcher, CPAMI Lab<br>[rezwan.xyz](https://rezwan.xyz) · [GitHub @rezwanh001](https://github.com/rezwanh001) | Developer and maintainer: skill, rules, linter, prompts, and platform guides |
-| **Prof. Zhou Wang**<br>Professor and Tier 1 Canada Research Chair, Electrical and Computer Engineering, University of Waterloo<br>[University profile](https://uwaterloo.ca/electrical-computer-engineering/profile/z70wang) · [Homepage](https://ece.uwaterloo.ca/~z70wang/) | PhD supervisor |
-| **Prof. Fakhri Karray**<br>Professor Emeritus, Electrical and Computer Engineering, University of Waterloo<br>[University profile](https://uwaterloo.ca/electrical-computer-engineering/profile/karray) | PhD supervisor |
+| **Prof. Zhou Wang**<br>Professor and Tier 1 Canada Research Chair, Department of Electrical and Computer Engineering, University of Waterloo<br>Director, [Waterloo Image and Vision Computing (IVC) Lab](https://ivc.uwaterloo.ca/)<br>[University profile](https://uwaterloo.ca/electrical-computer-engineering/profile/z70wang) · [Homepage](https://ece.uwaterloo.ca/~z70wang/) | Professor, University of Waterloo |
+| **Prof. Fakhreddine (Fakhri) Karray**<br>Professor of Machine Learning, Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)<br>Professor Emeritus, Department of Electrical and Computer Engineering, University of Waterloo<br>[MBZUAI profile](https://mbzuai.ac.ae/academics/faculty-directory/fakhreddine-fakhri-karray) · [University of Waterloo profile](https://uwaterloo.ca/electrical-computer-engineering/profile/karray) | Professor, MBZUAI and University of Waterloo |
 
 Developed at the [CPAMI Lab](https://uwaterloo.ca/centre-pattern-analysis-machine-intelligence/)
 (Centre for Pattern Analysis and Machine Intelligence), University of
@@ -180,9 +180,9 @@ The guidance draws on these published articles, cited in the rules where used
   journal, dataset, and survey paper writing guidelines and the AI prompt
   sheets that the paper-type structures and the drafting workflow adapt,
   used with his permission.
-- **Prof. Zhou Wang and Prof. Fakhri Karray** (University of Waterloo)
-  supervise the doctoral research of Md Rezwanul Haque at the CPAMI Lab,
-  where this resource was developed.
+- **Prof. Zhou Wang** (University of Waterloo) and **Prof. Fakhri Karray**
+  (MBZUAI and University of Waterloo), for their guidance of the research
+  from which this resource grew.
 - **Zhuang Liu Lab, Princeton University.** Much of the core guidance adapts
   Zhuang Liu's [*Writing Guide*](https://github.com/zlab-princeton-internal/writing-guide)
   and [*Figure & Table Guide*](https://github.com/zlab-princeton-internal/figure-guide),
