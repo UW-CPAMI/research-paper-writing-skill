@@ -20,7 +20,7 @@ jobs:
       matrix:
         python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install pytest
         run: python -m pip install --quiet pytest
       - name: Run tests
@@ -35,8 +35,8 @@ jobs:
     name: Links, README, build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Check relative links
@@ -45,7 +45,7 @@ jobs:
         run: python skill/research-paper-writing/scripts/lint_paper.py README.md --plain --fail-on warn
       - name: Build the skill package
         run: python tools/build.py
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: research-paper-writing-skill
           path: dist/
