@@ -1,6 +1,6 @@
 {
   "repo": "UW-CPAMI/research-paper-writing-skill",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "assets": [
     {
       "release": "v1.0.0",
@@ -14,6 +14,68 @@
     }
   ],
   "traffic": true,
-  "referrers": [],
-  "paths": []
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "t.co",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill",
+      "count": 9,
+      "uniques": 8
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main",
+      "count": 4,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/examples/good-paper/main.tex",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/platforms/claude.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/references.bib",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/SKILL.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/references/figures-tables.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/branches",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/commits/main",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tags",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
 }
