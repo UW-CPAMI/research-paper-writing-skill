@@ -1,6 +1,6 @@
 {
   "repo": "UW-CPAMI/research-paper-writing-skill",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "assets": [
     {
       "release": "v1.0.0",
@@ -29,7 +29,7 @@
   "paths": [
     {
       "path": "/UW-CPAMI/research-paper-writing-skill",
-      "count": 9,
+      "count": 10,
       "uniques": 8
     },
     {
@@ -38,42 +38,42 @@
       "uniques": 2
     },
     {
-      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/examples/good-paper/main.tex",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/platforms/claude.md",
-      "count": 1,
-      "uniques": 1
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/skill/research-paper-writing",
+      "count": 3,
+      "uniques": 2
     },
     {
       "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/references.bib",
-      "count": 1,
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/.github/workflows",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/platforms",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/tests",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/examples",
+      "count": 2,
       "uniques": 1
     },
     {
-      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/SKILL.md",
-      "count": 1,
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/skill/research-paper-writing/scripts",
+      "count": 2,
       "uniques": 1
     },
     {
-      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/references/figures-tables.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/branches",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/commits/main",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/tags",
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/examples/good-paper/main.tex",
       "count": 1,
       "uniques": 1
     }
