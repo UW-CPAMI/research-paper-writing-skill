@@ -1,6 +1,6 @@
 {
   "repo": "UW-CPAMI/research-paper-writing-skill",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "assets": [
     {
       "release": "v1.0.0",
@@ -29,8 +29,8 @@
   "paths": [
     {
       "path": "/UW-CPAMI/research-paper-writing-skill",
-      "count": 10,
-      "uniques": 8
+      "count": 14,
+      "uniques": 10
     },
     {
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main",
