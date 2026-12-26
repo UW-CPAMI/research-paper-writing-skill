@@ -11,6 +11,9 @@ All notable changes to this project are listed here. The format follows
 - `LICENSE` and `SECURITY.md` inside `skill/research-paper-writing/`, so a
   copied or installed skill folder carries both license texts and a security
   policy.
+- A README badge for the listing in
+  [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins#agent-skills)
+  (Agent Skills section).
 
 ### Changed
 

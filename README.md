@@ -12,6 +12,7 @@ or review articles.
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 [![Downloads](https://img.shields.io/github/downloads/UW-CPAMI/research-paper-writing-skill/total?label=downloads)](https://github.com/UW-CPAMI/research-paper-writing-skill/releases)
 [![GitHub stars](https://img.shields.io/github/stars/UW-CPAMI/research-paper-writing-skill?style=flat)](https://github.com/UW-CPAMI/research-paper-writing-skill/stargazers)
+[![Listed in Awesome AI Plugins](https://awesome.re/mentioned-badge.svg)](https://github.com/hashgraph-online/awesome-ai-plugins#agent-skills)
 
 ## People
 
