@@ -211,7 +211,10 @@ skill/research-paper-writing/
 │   ├── review-report-template.md
 │   └── sources.md              source tags and how sources combine
 ├── scripts/lint_paper.py
-└── assets/                     LaTeX preamble, plot template, example tables
+├── assets/                     LaTeX preamble, plot template, example tables
+├── LICENSE                     MIT for code, CC BY 4.0 for text (full texts)
+├── NOTICE.md                   attribution for adapted material
+└── SECURITY.md                 what the skill can do on your computer; how to report a problem
 prompts/                        system prompts (full and compact) and copy-paste prompts
 platforms/                      setup guides
 examples/                       a clean paper, a flawed paper, and a sample review

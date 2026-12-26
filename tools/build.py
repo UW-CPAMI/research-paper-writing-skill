@@ -6,8 +6,8 @@ Creates, in dist/:
   research-paper-writing.skill  the same archive under the .skill extension
 
 The archive's root is the research-paper-writing/ folder (as claude.ai
-requires). It also contains LICENSE.txt (CC BY 4.0), LICENSE-CODE.txt (MIT),
-and NOTICE-full.md from the repository root. The build checks the SKILL.md
+requires). The folder carries its own LICENSE (MIT for code, CC BY 4.0 for
+text) and SECURITY.md; the build adds NOTICE-full.md from the repository root. The build checks the SKILL.md
 frontmatter first and is reproducible: entries are sorted and timestamps fixed.
 
 Usage: python3 tools/build.py [--out DIR]
@@ -23,7 +23,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAME = "research-paper-writing"
 SKILL_DIR = os.path.join(ROOT, "skill", NAME)
-EXTRA = [("LICENSE", "LICENSE.txt"), ("LICENSE-CODE", "LICENSE-CODE.txt"), ("NOTICE.md", "NOTICE-full.md")]
+EXTRA = [("NOTICE.md", "NOTICE-full.md")]
 SKIP_DIRS = {"__pycache__", ".pytest_cache", ".git"}
 SKIP_FILES = {".DS_Store", "Thumbs.db"}
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)

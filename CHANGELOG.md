@@ -4,6 +4,19 @@ All notable changes to this project are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `LICENSE` and `SECURITY.md` inside `skill/research-paper-writing/`, so a
+  copied or installed skill folder carries both license texts and a security
+  policy.
+
+### Changed
+
+- The release ZIP takes its license texts from the skill folder's `LICENSE`
+  instead of separate `LICENSE.txt` and `LICENSE-CODE.txt` files.
+
 ## [1.0.0] - 2026-12-21
 
 First public version.

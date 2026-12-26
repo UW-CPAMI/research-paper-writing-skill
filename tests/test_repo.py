@@ -73,10 +73,17 @@ def test_build_creates_uploadable_archive(tmp_path):
         with zipfile.ZipFile(str(tmp_path / ("research-paper-writing" + ext))) as z:
             names = z.namelist()
     assert all(n.startswith("research-paper-writing/") for n in names)
-    for required in ("SKILL.md", "NOTICE.md", "NOTICE-full.md", "LICENSE.txt", "LICENSE-CODE.txt",
+    for required in ("SKILL.md", "NOTICE.md", "NOTICE-full.md", "LICENSE", "SECURITY.md",
                      "scripts/lint_paper.py", "references/writing-rules.md"):
         assert "research-paper-writing/" + required in names
     assert not any("__pycache__" in n or n.endswith(".pyc") for n in names)
+
+
+def test_skill_license_contains_both_license_texts():
+    """The skill folder is often copied alone, so its LICENSE must carry both full texts."""
+    skill = open(os.path.join(ROOT, "skill", "research-paper-writing", "LICENSE"), encoding="utf-8").read()
+    for name in ("LICENSE", "LICENSE-CODE"):
+        assert open(os.path.join(ROOT, name), encoding="utf-8").read().strip() in skill, name
 
 
 def test_relative_links_resolve(capsys):

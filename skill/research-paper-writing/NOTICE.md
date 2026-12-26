@@ -25,5 +25,5 @@ Md Rezwanul Haque (CPAMI Lab).
 
 Not affiliated with or endorsed by Princeton University or the University of
 Waterloo. The full notice, with all changes listed, is `NOTICE.md` at the
-repository root; the release ZIP includes it as `NOTICE-full.md` along with
-both license texts.
+repository root; the release ZIP includes it as `NOTICE-full.md`. Both license
+texts are in `LICENSE` in this folder.
