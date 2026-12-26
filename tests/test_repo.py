@@ -113,3 +113,16 @@ def test_no_email_addresses_in_repository_text():
 
 def test_planning_notes_are_ignored():
     assert "PROJECT_BRIEF.md" in open(os.path.join(ROOT, ".gitignore"), encoding="utf-8").read()
+
+
+def test_claude_plugin_manifests_agree():
+    """The marketplace entry and plugin.json must agree, and the skills path must hold the skill."""
+    import json
+    plugin = json.load(open(os.path.join(ROOT, ".claude-plugin", "plugin.json"), encoding="utf-8"))
+    market = json.load(open(os.path.join(ROOT, ".claude-plugin", "marketplace.json"), encoding="utf-8"))
+    entry = [p for p in market["plugins"] if p["name"] == plugin["name"]]
+    assert len(entry) == 1
+    assert entry[0]["version"] == plugin["version"]
+    assert entry[0]["source"] == "./"
+    skills_dir = os.path.normpath(os.path.join(ROOT, plugin["skills"]))
+    assert os.path.isfile(os.path.join(skills_dir, "research-paper-writing", "SKILL.md"))

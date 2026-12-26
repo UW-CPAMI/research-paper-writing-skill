@@ -37,6 +37,16 @@ in `skill/research-paper-writing/references/` as project knowledge.
 
 Claude Code reads skills from folders; no ZIP is needed.
 
+The quickest way is the plugin, installed with two commands in Claude Code:
+
+```text
+/plugin marketplace add UW-CPAMI/research-paper-writing-skill
+/plugin install research-paper-writing@uw-cpami
+```
+
+It appears in `/skills` as `research-paper-writing:research-paper-writing`.
+To install the folder yourself instead (use one way, not both):
+
 ```bash
 git clone https://github.com/UW-CPAMI/research-paper-writing-skill.git
 

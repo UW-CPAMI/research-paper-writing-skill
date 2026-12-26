@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "research-paper-writing",
+  "displayName": "Research Paper Writing",
+  "description": "Write, review and polish computer science, AI and electrical engineering research papers: rule-based reviews, a standard-library LaTeX linter (undefined references, missing citations, double-blind leaks) and step-by-step drafting, without inventing data, results or citations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "UW-CPAMI",
+    "url": "https://github.com/UW-CPAMI"
+  },
+  "homepage": "https://github.com/UW-CPAMI/research-paper-writing-skill",
+  "repository": "https://github.com/UW-CPAMI/research-paper-writing-skill",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": ["agent-skills", "research", "paper-writing", "latex", "linter", "academic-writing"],
+  "skills": "./skill/"
+}

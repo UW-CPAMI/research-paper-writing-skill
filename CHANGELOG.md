@@ -11,6 +11,10 @@ All notable changes to this project are listed here. The format follows
 - `LICENSE` and `SECURITY.md` inside `skill/research-paper-writing/`, so a
   copied or installed skill folder carries both license texts and a security
   policy.
+- A Claude Code plugin marketplace (`.claude-plugin/marketplace.json` and
+  `.claude-plugin/plugin.json`), so the skill installs with
+  `/plugin marketplace add UW-CPAMI/research-paper-writing-skill` and
+  `/plugin install research-paper-writing@uw-cpami`.
 - A README badge for the listing in
   [Awesome AI Plugins](https://github.com/hashgraph-online/awesome-ai-plugins#agent-skills)
   (Agent Skills section).

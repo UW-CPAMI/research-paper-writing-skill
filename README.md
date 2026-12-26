@@ -58,7 +58,7 @@ checked and links to the official documentation.
 | You use | What you do | Full guide |
 |---|---|---|
 | 💬 **Claude** (claude.ai, desktop, mobile) | Upload the ZIP under **Customize > Skills** | [Step by step](#-claude-on-the-web) · [claude.md](platforms/claude.md) |
-| 💻 **Claude Code** (VS Code, terminal) | Link or copy the skill folder into `~/.claude/skills/` | [Step by step](#-claude-code-in-vs-code) · [claude.md](platforms/claude.md#claude-code) |
+| 💻 **Claude Code** (VS Code, terminal) | Install the plugin with two commands, or link the skill folder into `~/.claude/skills/` | [Step by step](#-claude-code-in-vs-code) · [claude.md](platforms/claude.md#claude-code) |
 | ✨ **Gemini** | Upload the ZIP under **Customize > Skills > Create > Upload** | [Step by step](#-gemini-on-the-web) · [gemini.md](platforms/gemini.md) |
 | 🤖 **ChatGPT** | A Project with the full prompt and reference files; or upload the skill (Business, Enterprise, Edu) | [chatgpt.md](platforms/chatgpt.md) |
 | 🔎 **Perplexity** | Upload the skill, or a Project with the compact prompt | [perplexity.md](platforms/perplexity.md) |
@@ -90,9 +90,22 @@ You need a Claude account on any plan, with code execution turned on.
 
 ### 💻 Claude Code in VS Code
 
-Claude Code reads skills from a folder, so there is no ZIP to upload. These
-are the exact steps used to install the skill in the Claude Code extension
-for VS Code; they work the same in the terminal.
+Claude Code reads skills from a folder, so there is no ZIP to upload.
+
+**Quickest: install it as a plugin.** Type these two commands in Claude Code:
+
+```text
+/plugin marketplace add UW-CPAMI/research-paper-writing-skill
+/plugin install research-paper-writing@uw-cpami
+```
+
+The skill is then listed in `/skills` as
+`research-paper-writing:research-paper-writing`. Run
+`/plugin marketplace update uw-cpami` later to get new versions.
+
+**Or link the folder yourself.** These are the exact steps used to install
+the skill in the Claude Code extension for VS Code; they work the same in the
+terminal. Use one way or the other: with both, the skill is listed twice.
 
 1. **Get the repository** (any folder you like):
 

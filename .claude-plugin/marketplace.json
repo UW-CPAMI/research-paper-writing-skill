@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "uw-cpami",
+  "owner": {
+    "name": "UW-CPAMI",
+    "url": "https://github.com/UW-CPAMI"
+  },
+  "metadata": {
+    "description": "Research tools from the CPAMI Lab, University of Waterloo."
+  },
+  "plugins": [
+    {
+      "name": "research-paper-writing",
+      "source": "./",
+      "description": "Write, review and polish computer science, AI and electrical engineering research papers, with a standard-library LaTeX linter, without inventing data, results or citations.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
