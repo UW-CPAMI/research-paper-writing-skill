@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "research-paper-writing-skill: An Agent Skill, Prompts, and Linter for Writing Research Papers"
-version: 1.0.0
+version: 1.0.1
 authors:
   - family-names: Islam
     given-names: Md. Milon

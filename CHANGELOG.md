@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-26
+
 ### Added
 
 - `LICENSE` and `SECURITY.md` inside `skill/research-paper-writing/`, so a

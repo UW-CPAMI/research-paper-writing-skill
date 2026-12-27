@@ -313,7 +313,7 @@ If this project helps your work, please cite it (see
   author  = {Islam, Md. Milon and Haque, Md Rezwanul and Wang, Zhou and Karray, Fakhri},
   title   = {research-paper-writing-skill: An Agent Skill, Prompts, and Linter for Writing Research Papers},
   year    = {2026},
-  version = {1.0.0},
+  version = {1.0.1},
   url     = {https://github.com/UW-CPAMI/research-paper-writing-skill}
 }
 ```

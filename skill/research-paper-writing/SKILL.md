@@ -3,7 +3,7 @@ name: research-paper-writing
 description: Write, review, and polish computer science, AI, and electrical engineering research papers (conference papers, journal articles, dataset papers, survey or review articles), usually in LaTeX. Use when the user asks to review, audit, edit, proofread, tighten, or draft a paper or one of its sections (title, abstract, introduction, method, results, related work, conclusion); to check figures, tables, captions, citations, or the bibliography; to prepare a double-blind or journal submission; to cut a paper to the page limit; or to write a rebuttal, response to reviewers, or camera-ready version. Combines rules adapted from the Zhuang Liu Lab writing and figure guides (Princeton), paper-type guidelines by Md. Milon Islam, and published advice on scientific writing, each rule with a source tag. Includes a standard-library LaTeX linter. Never invents data, results, or citations.
 license: CC BY 4.0 (text) and MIT (scripts); see NOTICE.md
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   repository: https://github.com/UW-CPAMI/research-paper-writing-skill
 ---
 
