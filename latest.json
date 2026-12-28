@@ -1,6 +1,6 @@
 {
   "repo": "UW-CPAMI/research-paper-writing-skill",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "assets": [
     {
       "release": "v1.0.1",
@@ -39,8 +39,8 @@
   "paths": [
     {
       "path": "/UW-CPAMI/research-paper-writing-skill",
-      "count": 17,
-      "uniques": 13
+      "count": 18,
+      "uniques": 14
     },
     {
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main",
@@ -68,6 +68,11 @@
       "uniques": 2
     },
     {
+      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/prompts",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/tests",
       "count": 2,
       "uniques": 2
@@ -80,11 +85,6 @@
     {
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/skill/research-paper-writing/scripts",
       "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/examples/good-paper/main.tex",
-      "count": 1,
       "uniques": 1
     }
   ]
