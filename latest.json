@@ -1,6 +1,6 @@
 {
   "repo": "UW-CPAMI/research-paper-writing-skill",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "assets": [
     {
       "release": "v1.0.1",
@@ -63,6 +63,16 @@
       "uniques": 2
     },
     {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/UW-CPAMI/research-paper-writing-skill/blob/main/skill/research-paper-writing/scripts/lint_paper.py",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/.github/workflows",
       "count": 2,
       "uniques": 2
@@ -81,16 +91,6 @@
       "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/tests",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/examples",
-      "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/UW-CPAMI/research-paper-writing-skill/tree/main/skill/research-paper-writing/scripts",
-      "count": 2,
-      "uniques": 1
     }
   ]
 }
